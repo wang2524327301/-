@@ -1,0 +1,25 @@
+# ===== 数据与模型权重：不要提交 =====
+data/
+*.pth
+*.pt
+*.tar.gz
+*.zip
+
+# ===== 实验日志保留（history/config 是结果，应该提交）=====
+# 不要在这里写 runs/ 整目录忽略，否则连 history.json 也丢了
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/

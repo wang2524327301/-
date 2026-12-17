@@ -1,0 +1,14 @@
+{
+  "dataset": "cifar10",
+  "train_fraction": 1.0,
+  "epochs": 60,
+  "batch_size": 64,
+  "lr": 0.01,
+  "temperature": 4.0,
+  "alpha": 0.5,
+  "beta": 0.5,
+  "gamma": 0.5,
+  "delta": 0.5,
+  "seed": 0,
+  "teacher": "C:\\Users\\王康杰\\Desktop\\-\\scr\\runs\\teacher\\teacher_best.pth"
+}

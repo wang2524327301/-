@@ -1,0 +1,12 @@
+{
+  "data_root": "C:\\Users\\Íõ¿µ½Ü\\Desktop\\-\\data",
+  "out_dir": "C:\\Users\\Íõ¿µ½Ü\\Desktop\\-\\scr\\runs_cifar100\\teacher",
+  "epochs": 15,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 0,
+  "num_workers": 2,
+  "weights": "v2",
+  "device": "cuda"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "model": "teacher",
+    "top1": 0.9657,
+    "top5": 0.9995,
+    "params_m": 23.529,
+    "size_mb": 89.75,
+    "flops_g": 8.174,
+    "latency_ms_per_image": 3.906
+  },
+  {
+    "model": "student_scratch",
+    "top1": 0.893,
+    "top5": 0.9964,
+    "params_m": 2.237,
+    "size_mb": 8.53,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 3.769
+  },
+  {
+    "model": "student_distill",
+    "top1": 0.9066,
+    "top5": 0.997,
+    "params_m": 2.237,
+    "size_mb": 8.53,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 4.211
+  },
+  {
+    "model": "student_feat",
+    "top1": 0.9125,
+    "top5": 0.9971,
+    "params_m": 2.237,
+    "size_mb": 8.53,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 3.588
+  },
+  {
+    "model": "student_at",
+    "top1": 0.9073,
+    "top5": 0.9977,
+    "params_m": 2.237,
+    "size_mb": 8.53,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 3.911
+  },
+  {
+    "model": "student_fusion",
+    "top1": 0.9115,
+    "top5": 0.9971,
+    "params_m": 2.237,
+    "size_mb": 8.53,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 3.502
+  },
+  {
+    "model": "student_distill_vit",
+    "top1": 0.9076,
+    "top5": 0.9977,
+    "params_m": 2.237,
+    "size_mb": 8.53,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 4.14
+  }
+]

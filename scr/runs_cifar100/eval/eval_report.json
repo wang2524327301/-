@@ -1,0 +1,29 @@
+[
+  {
+    "model": "teacher",
+    "top1": 0.8386,
+    "top5": 0.9795,
+    "params_m": 23.713,
+    "size_mb": 90.46,
+    "flops_g": 8.175,
+    "latency_ms_per_image": 4.028
+  },
+  {
+    "model": "student_scratch",
+    "top1": 0.6713,
+    "top5": 0.8927,
+    "params_m": 2.352,
+    "size_mb": 8.97,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 3.787
+  },
+  {
+    "model": "student_distill",
+    "top1": 0.7086,
+    "top5": 0.9261,
+    "params_m": 2.352,
+    "size_mb": 8.97,
+    "flops_g": 0.599,
+    "latency_ms_per_image": 3.794
+  }
+]

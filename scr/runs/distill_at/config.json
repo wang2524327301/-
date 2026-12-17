@@ -1,0 +1,10 @@
+{
+  "mode": "at",
+  "epochs": 60,
+  "batch_size": 64,
+  "lr": 0.01,
+  "T": 4.0,
+  "alpha": 0.5,
+  "beta": 1.0,
+  "seed": 0
+}

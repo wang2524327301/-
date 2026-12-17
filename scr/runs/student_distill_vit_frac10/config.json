@@ -1,0 +1,13 @@
+{
+  "dataset": "cifar10",
+  "teacher_type": "vit",
+  "train_fraction": 0.1,
+  "epochs": 60,
+  "batch_size": 64,
+  "lr": 0.01,
+  "weight_decay": 0.0001,
+  "temperature": 4.0,
+  "alpha": 0.5,
+  "seed": 0,
+  "teacher": "C:\\Users\\王康杰\\Desktop\\-\\scr\\runs\\vit_teacher\\vit_teacher_best.pth"
+}
